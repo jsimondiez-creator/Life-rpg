@@ -1,0 +1,9 @@
+LIFE RPG 2.6.0 — candidata a estable
+Exporta JSON desde Ajustes en tu HTML anterior. Descomprime esta carpeta.
+Prueba local: abre una terminal en esta carpeta y ejecuta python -m http.server 8000. Abre http://localhost:8000 en Chrome o Edge.
+Para móvil/iPad y uso habitual, publica todos los archivos de esta carpeta en un alojamiento estático HTTPS (por ejemplo GitHub Pages). Mantén siempre la misma dirección y ruta. No publiques tu JSON personal.
+Windows: menú del navegador > instalar aplicación. Android: menú > instalar o añadir a pantalla de inicio. iPad: Safari > Compartir > Añadir a pantalla de inicio.
+Importa tu JSON desde Ajustes. Abre el panel Life RPG 2.6.0 y solicita almacenamiento persistente. No garantiza protección frente al borrado manual. Exporta copias periódicas.
+Offline: espera a que el panel indique recursos preparados, desconecta internet y recarga. Comprueba misiones, retratos y guardado. Reconecta para recibir actualizaciones.
+Actualizaciones: publica los archivos nuevos juntos en la misma ruta, incrementando la versión de caché en sw.js y APP_VERSION en pwa.js. Cierra otras ventanas, termina el temporizador y cualquier edición, exporta copia y confirma Aplicar actualización cuando aparezca. No borres datos del sitio.
+Pruebas: node pruebas-regresion.cjs index.html (12 casos superados); node pruebas-sw.cjs (4 casos simulados superados). Chromium bloqueó HTTP local por política del entorno; instalación, offline real, persistencia física y actualización real pendientes. No hay sincronización ni servidor de datos. El modelo de datos original no se modifica.
